@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Books · Kavignar A. Maruthakasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=DM+Sans:wght@400;500;700&family=Noto+Sans+Tamil:wght@400;500;700&family=Noto+Serif+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#26140b;--bg2:#1b0e08;--card:#33201a;--line:#4a3728;--tan:#c9a27a;--gold:#d8b48c;--ink:#ece3d6;--soft:#a89a8a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.7 "DM Sans","Noto Sans Tamil",system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip}
+html[lang=ta] body{line-height:1.85}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond","Noto Serif Tamil",serif;font-weight:500;line-height:1.12}
+html[lang=ta] h1,html[lang=ta] h2,html[lang=ta] h3,html[lang=ta] .serif{font-family:"Noto Serif Tamil",serif;line-height:1.4}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{display:block;font:700 12px/1.4 "DM Sans","Noto Sans Tamil",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--tan);margin-bottom:14px}
+.eyebrow::before{content:"| "}.eyebrow::after{content:" |"}
+html[lang=ta] .eyebrow{letter-spacing:.04em;text-transform:none;font-size:13px}
+/* header */
+header{background:#0b0705;border-bottom:1px solid var(--line);position:relative;z-index:10}
+.nav{display:flex;align-items:center;gap:28px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font:600 26px/1 "Cormorant Garamond","Noto Serif Tamil",serif;color:var(--tan)}
+.brand i{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,#b5521b 0 30%,#e5a224 31% 34%,#1b1a14 35% 56%,#3a382c 57% 58%,#1b1a14 59% 76%,#3a382c 77% 78%,#1b1a14 79%)}
+.menu{display:flex;gap:30px;margin-left:auto;align-items:center}
+.menu a{font:600 12px/1 "DM Sans","Noto Sans Tamil",sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:9px 0;border-bottom:1px solid transparent;transition:.2s}
+html[lang=ta] .menu a{letter-spacing:.02em;text-transform:none;font-size:14.5px}
+.menu a:hover,.menu a.on{color:var(--tan);border-color:var(--tan)}
+.langb{border:1px solid var(--tan);color:var(--tan);background:none;padding:9px 16px;font:700 12px/1 "DM Sans","Noto Sans Tamil",sans-serif;cursor:pointer}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--tan);color:var(--tan);width:44px;height:40px;font-size:20px;cursor:pointer}
+/* title */
+.top{padding:84px 0 40px;background:radial-gradient(ellipse at 80% 0,#4a2c1a 0,#26140b 60%)}
+.top h1{font-size:76px;color:var(--gold);margin-bottom:14px}
+.top p{max-width:560px;color:var(--soft);font-size:17px}
+/* book cover (placeholder art, replace with real cover images) */
+.cover{position:relative;width:100%;aspect-ratio:2/3;border-radius:3px 8px 8px 3px;display:flex;flex-direction:column;justify-content:space-between;padding:24px 22px;text-align:center;box-shadow:-10px 14px 30px #000a;overflow:hidden;isolation:isolate}
+.cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:13px;background:linear-gradient(90deg,#00000066,#ffffff22 60%,#0000);z-index:1}
+.cover small{font:700 9px/1.4 "DM Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;opacity:.8}
+.cover b{font:italic 700 34px/1.05 "Cormorant Garamond","Noto Serif Tamil",serif}
+html[lang=ta] .cover b{font:700 22px/1.35 "Noto Serif Tamil",serif}
+.cover em{font:400 11px/1.4 "DM Sans",sans-serif;font-style:normal;letter-spacing:.16em;opacity:.8;text-transform:uppercase}
+.cover .ph{position:absolute;inset:auto 0 17%;text-align:center;font:600 10px/1 "DM Sans",sans-serif;letter-spacing:.3em;opacity:.35;z-index:-1}
+.c1{background:linear-gradient(160deg,#5a3a24,#2a170d);color:var(--gold);border:1px solid #6b4a30}
+.c2{background:linear-gradient(160deg,#efe0c6,#d9bf93);color:#4a2c1a}
+.c3{background:radial-gradient(circle at 70% 25%,#7a4e2e 0,#2a170d 62%);color:#f0d9b0;border:1px solid #8a5f38}
+.c3::after{content:"";position:absolute;right:-30px;top:30px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#fff3bd 0,#efc95a 22%,#c9962a 58%,#8b5d0b 100%);opacity:.85;z-index:-1}
+/* now available */
+.sec{padding:80px 0}
+.sec h2{font-size:48px;margin-bottom:8px;color:var(--ink)}
+.sec .sub{color:var(--soft);margin-bottom:44px}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.book{display:grid;grid-template-columns:190px 1fr;gap:30px;background:var(--card);border:1px solid var(--line);padding:30px;position:relative}
+.tag{display:inline-block;font:700 10px/1 "DM Sans","Noto Sans Tamil",sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:7px 11px;border:1px solid var(--tan);color:var(--tan);margin-bottom:14px}
+.tag.ok{background:var(--tan);color:#1b0e08}
+html[lang=ta] .tag{letter-spacing:.03em;text-transform:none;font-size:12px}
+.book h3{font-size:30px;margin-bottom:4px}
+.by{color:var(--tan);font-size:14px;margin-bottom:12px}
+.book p{color:#b9ab9a;font-size:15px;margin-bottom:16px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--soft);font-size:13px;margin-bottom:20px;list-style:none}
+.facts b{color:var(--ink);font-weight:500}
+.row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.price{font:500 34px/1 "Cormorant Garamond",serif;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;font:700 13px/1 "DM Sans","Noto Sans Tamil",sans-serif;letter-spacing:.06em;border:1px solid var(--tan);cursor:pointer;transition:.2s;background:none;color:var(--tan)}
+.btn.fill{background:var(--tan);color:#1b0e08}.btn.fill:hover{background:var(--gold)}
+.btn:hover{background:var(--tan);color:#1b0e08}
+.btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* launching soon */
+.soon{background:linear-gradient(180deg,var(--bg2),#150a05);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.feature h2{font-size:58px;color:var(--gold);margin-bottom:14px}
+.feature p.lead{font-size:17px;color:#cdbca6;max-width:520px;margin-bottom:28px}
+.count{display:flex;gap:14px;margin-bottom:30px}
+.count div{min-width:84px;text-align:center;border:1px solid var(--line);background:#26140b;padding:16px 8px 12px}
+.count b{display:block;font:500 40px/1 "Cormorant Garamond",serif;color:var(--ink)}
+.count span{font:700 10px/1 "DM Sans","Noto Sans Tamil",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+html[lang=ta] .count span{letter-spacing:.02em;text-transform:none;font-size:12px}
+.feature .cw{position:relative;max-width:330px;margin:0 auto;transform:rotate(3deg)}
+.feature .cw .badge{position:absolute;right:-26px;top:-26px;z-index:3;width:92px;height:92px;border-radius:50%;background:var(--tan);color:#1b0e08;display:grid;place-items:center;text-align:center;font:italic 700 16px/1.1 "Cormorant Garamond","Noto Serif Tamil",serif;transform:rotate(-10deg);box-shadow:0 8px 20px #0008;padding:10px}
+html[lang=ta] .feature .cw .badge{font:700 13px/1.3 "Noto Serif Tamil",serif}
+.feature .cw::before{content:"";position:absolute;inset:-26px -34px -26px -34px;border-radius:50%;background:radial-gradient(circle,#c9a27a30,#0000 66%);z-index:-1}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+footer{background:#0b0705;color:#b9a58e;padding:48px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;align-items:center;flex-wrap:wrap}
+footer a.mail{background:var(--tan);color:#1b0e08;padding:13px 24px;font-weight:700}
+@media(max-width:1000px){.shelf{grid-template-columns:1fr}.feature{gap:50px}}
+@media(max-width:900px){
+ .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;gap:0;padding:10px 28px 22px;background:#0b0705;border-bottom:1px solid var(--line)}
+ .menu.open{display:flex}.menu a{padding:14px 0;width:100%}.menu .langb{margin-top:10px}.burger{display:block}
+ .top{padding:56px 0 30px}.top h1{font-size:52px}.sec{padding:56px 0}.sec h2{font-size:38px}
+ .feature{grid-template-columns:1fr}.feature h2{font-size:42px}.feature .cw{order:-1;max-width:250px;margin-bottom:20px}
+}
+@media(max-width:560px){.wrap{padding:0 20px}.book{grid-template-columns:1fr;padding:22px;gap:22px}.book .cover{max-width:200px;margin:0 auto}.count div{min-width:0;flex:1}.count b{font-size:32px}}
+</style></head><body>
+<div id="app"></div>
+<script>
+/* ===== EDIT HERE: replace the placeholders with the real book details ===== */
+const EMAIL="maruthakasi.a@gmail.com";
+const BOOKS=[ /* books on sale now */
+ {cover:"c1",
+  title:["Book Title One","நூலின் தலைப்பு ஒன்று"],
+  desc:["A short description of the book goes here, two or three lines about what readers will find inside.","நூலைப் பற்றிய சுருக்கமான அறிமுகம் இங்கே இடம்பெறும்; வாசகர்கள் இதில் என்ன காண்பார்கள் என்பது இரண்டு மூன்று வரிகளில்."],
+  year:"2024",pages:"000",lang:["Tamil","தமிழ்"],price:"₹000",link:"#"},
+ {cover:"c2",
+  title:["Book Title Two","நூலின் தலைப்பு இரண்டு"],
+  desc:["A short description of the second book goes here, two or three lines about its theme.","இரண்டாவது நூலைப் பற்றிய சுருக்கமான அறிமுகம் இங்கே இடம்பெறும்."],
+  year:"2023",pages:"000",lang:["Tamil","தமிழ்"],price:"₹000",link:"#"}
+];
+const UPCOMING={cover:"c3",
+  title:["Upcoming Book Title","வரவிருக்கும் நூலின் தலைப்பு"],
+  desc:["A few lines teasing the new book: what it is about and why readers have been waiting for it.","புதிய நூலைப் பற்றிய சிறு முன்னோட்டம்: அது எதைப் பற்றியது, வாசகர்கள் ஏன் அதற்காகக் காத்திருக்கிறார்கள் என்பது."],
+  /* placeholder launch date: 45 days from today. Replace with e.g. new Date("2027-03-01T10:00:00+05:30") */
+  date:new Date(Date.now()+45*864e5)};
+/* ========================================================================== */
+let lang="en";try{lang=localStorage.getItem("lang")||"en"}catch(e){}
+const L=(a,b)=>lang==="ta"?b:a;
+const LIVE="index.html";
+const bag='<svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>';
+const bell='<svg viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4z"/><path d="M10 21h4"/></svg>';
+const cover=(c,t,tag)=>`<div class="cover ${c}"><small>${L("Kavignar A. Maruthakasi","கவிஞர் அ. மருதகாசி")}</small><span class="ph">${L("COVER IMAGE","அட்டைப்படம்")}</span><b>${L(t[0],t[1])}</b><em>${tag||""}</em></div>`;
+const MENU=[[LIVE+"#home","Home","முகப்பு"],[LIVE+"#songs","Songs","பாடல்கள்"],[LIVE+"#gallery","Gallery","படத்தொகுப்பு"],["#","Books","நூல்கள்",1]];
+function setLang(){lang=lang==="en"?"ta":"en";try{localStorage.setItem("lang",lang)}catch(e){};draw()}
+function tick(){const el=document.getElementById("cd");if(!el)return;const d=Math.max(0,UPCOMING.date-Date.now()),s=Math.floor(d/1e3);
+ const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+ el.innerHTML=[[L("Days","நாள்"),v[0]],[L("Hours","மணி"),v[1]],[L("Minutes","நிமிடம்"),v[2]],[L("Seconds","விநாடி"),v[3]]].map(x=>`<div><b>${String(x[1]).padStart(2,"0")}</b><span>${x[0]}</span></div>`).join("")}
+function draw(){document.documentElement.lang=lang;
+ const u=UPCOMING,dt=u.date.toLocaleDateString(lang==="ta"?"ta-IN":"en-IN",{day:"numeric",month:"long",year:"numeric"});
+ document.getElementById("app").innerHTML=`
+<header><div class="wrap"><div class="nav"><a class="brand" href="${LIVE}#home"><i></i>${L("A. Maruthakasi","அ. மருதகாசி")}</a>
+<button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button>
+<nav class="menu">${MENU.map(m=>`<a href="${m[0]}"${m[3]?' class="on"':""}>${L(m[1],m[2])}</a>`).join("")}<button class="langb" onclick="setLang()">${lang==="en"?"தமிழ்":"English"}</button></nav></div></div></header>
+<section class="top"><div class="wrap"><span class="eyebrow">${L("Bookshelf","நூல் அலமாரி")}</span><h1>${L("Books","நூல்கள்")}</h1><p>${L("Books by and about Kavignar A. Maruthakasi, available to read and keep.","கவிஞர் அ. மருதகாசி எழுதிய, அவரைப் பற்றிய நூல்கள்: படிக்கவும் பாதுகாக்கவும்.")}</p></div></section>
+<section class="sec"><div class="wrap"><span class="eyebrow">${L("In stock","கிடைக்கிறது")}</span><h2>${L("Available now","இப்போது கிடைக்கிறது")}</h2><p class="sub">${L("Order your copy today.","உங்கள் பிரதியை இன்றே வாங்குங்கள்.")}</p>
+<div class="shelf">${BOOKS.map(b=>`<article class="book">${cover(b.cover,b.title,b.year)}<div><span class="tag ok">${L("Available now","கிடைக்கிறது")}</span><h3>${L(b.title[0],b.title[1])}</h3><div class="by">${L("by Kavignar A. Maruthakasi","கவிஞர் அ. மருதகாசி")}</div><p>${L(b.desc[0],b.desc[1])}</p>
+<ul class="facts"><li>${L("Language","மொழி")}: <b>${L(b.lang[0],b.lang[1])}</b></li><li>${L("Pages","பக்கங்கள்")}: <b>${b.pages}</b></li><li>${L("Year","ஆண்டு")}: <b>${b.year}</b></li></ul>
+<div class="row"><span class="price">${b.price}</span><a class="btn fill" href="${b.link}">${bag}${L("Buy now","வாங்க")}</a></div></div></article>`).join("")}</div></div></section>
+<section class="sec soon"><div class="wrap feature"><div><span class="eyebrow">${L("Launching soon","விரைவில் வெளியீடு")}</span><h2>${L(u.title[0],u.title[1])}</h2><p class="lead">${L(u.desc[0],u.desc[1])}</p>
+<div class="count" id="cd"></div>
+<div class="row"><a class="btn fill" href="mailto:${EMAIL}?subject=${encodeURIComponent(L("Notify me about the new book","புதிய நூல் வெளியீட்டை அறிவிக்கவும்"))}">${bell}${L("Notify me at launch","வெளியீட்டில் தெரிவிக்கவும்")}</a><a class="btn" href="mailto:${EMAIL}?subject=${encodeURIComponent(L("Pre-order enquiry","முன்பதிவு விசாரணை"))}">${L("Pre-order enquiry","முன்பதிவு")}</a></div>
+<p class="note">${L("Expected launch","வெளியீடு எதிர்பார்ப்பு")}: ${dt}</p></div>
+<div class="cw"><span class="badge">${L("coming soon","விரைவில்")}</span>${cover(u.cover,u.title,L("New release","புதிய வெளியீடு"))}</div></div></section>
+<footer><div class="wrap"><div><div class="serif" style="font-size:24px;color:var(--gold);margin-bottom:6px">${L("Kavignar A. Maruthakasi","கவிஞர் அ. மருதகாசி")}</div>${L("For bulk orders, bookshops or any enquiry, write to the family.","மொத்த ஆர்டர்கள், புத்தகக் கடைகள் அல்லது எந்த விசாரணைக்கும் குடும்பத்தினருக்கு எழுதுங்கள்.")}</div><a class="mail" href="mailto:${EMAIL}">${EMAIL}</a></div></footer>`;
+ tick()}
+draw();setInterval(tick,1000);
+</script></body></html>
